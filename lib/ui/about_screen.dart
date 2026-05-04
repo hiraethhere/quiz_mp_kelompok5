@@ -71,24 +71,6 @@ class AboutScreen extends StatelessWidget {
               ),
             ),
             const SizedBox(height: 18),
-            ValueListenableBuilder<ThemeMode>(
-              valueListenable: ThemeController.themeMode,
-              builder: (context, themeMode, child) {
-                final isDark = themeMode == ThemeMode.dark;
-
-                return Card(
-                  child: SwitchListTile(
-                    contentPadding: const EdgeInsets.symmetric(horizontal: 18, vertical: 8),
-                    secondary: Icon(isDark ? Icons.dark_mode_rounded : Icons.light_mode_rounded),
-                    title: const Text('Dark Mode'),
-                    subtitle: const Text('Aktifkan untuk tampilan yang lebih modern.'),
-                    value: isDark,
-                    onChanged: ThemeController.changeTheme,
-                  ),
-                );
-              },
-            ),
-            const SizedBox(height: 18),
             Card(
               child: Padding(
                 padding: const EdgeInsets.all(18),
@@ -96,12 +78,12 @@ class AboutScreen extends StatelessWidget {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(
-                      'Identitas Praktikum',
+                      'Kelompok 5',
                       style: Theme.of(context).textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w800),
                     ),
                     const SizedBox(height: 10),
-                    const Text('Nama Mahasiswa: isi nama Anda'),
-                    const Text('Kelas: isi kelas Anda'),
+                    const Text('Nama Mahasiswa: M. Reza Arifin, Naqib, dan Shidqi'),
+                    const Text('Kelas: TI - 4B'),
                     const Text('Materi: Flutter dan Firebase'),
                   ],
                 ),

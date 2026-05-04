@@ -1,45 +1,43 @@
 {
   "project_info": {
-    "project_number": "555241514122",
-    "project_id": "kuis-4-kelompok-5",
-    "storage_bucket": "kuis-4-kelompok-5.firebasestorage.app"
+    "project_number": "259783163777",
+    "project_id": "crud-kelompok-5",
+    "storage_bucket": "crud-kelompok-5.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:555241514122:android:2424dce82f332142d83973",
-        "android_client_info": {
-          "package_name": "com.example.project_kuis_4"
-        }
-      },
-      "oauth_client": [],
-      "api_key": [
-        {
-          "current_key": "AIzaSyBLEIjwQ0J9HFR5Ika34y5ZaDZOCX2xEtw"
-        }
-      ],
-      "services": {
-        "appinvite_service": {
-          "other_platform_oauth_client": []
-        }
-      }
-    },
-    {
-      "client_info": {
-        "mobilesdk_app_id": "1:555241514122:android:d50ff3cb0cd2f7f9d83973",
+        "mobilesdk_app_id": "1:259783163777:android:931dff9d7c3e7b43d1f280",
         "android_client_info": {
           "package_name": "com.example.quiz_crud_kel_5"
         }
       },
-      "oauth_client": [],
+      "oauth_client": [
+        {
+          "client_id": "259783163777-v6c6kspqn3kb7j3e8f9p7jcjmq4iv4ku.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
       "api_key": [
         {
-          "current_key": "AIzaSyBLEIjwQ0J9HFR5Ika34y5ZaDZOCX2xEtw"
+          "current_key": "AIzaSyBTLgxkI_zCdcnuRURPllYeIPYA148nAho"
         }
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": []
+          "other_platform_oauth_client": [
+            {
+              "client_id": "259783163777-v6c6kspqn3kb7j3e8f9p7jcjmq4iv4ku.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "259783163777-cub78fktsvfct5j8t34g18vgouruednu.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.quizCrudKel5"
+              }
+            }
+          ]
         }
       }
     }

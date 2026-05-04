@@ -41,48 +41,51 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyAtlCEvSl7pn8L6baDTz2jaP4sb4wC7inA',
-    appId: '1:555241514122:web:a665c565da115785d83973',
-    messagingSenderId: '555241514122',
-    projectId: 'kuis-4-kelompok-5',
-    authDomain: 'kuis-4-kelompok-5.firebaseapp.com',
-    storageBucket: 'kuis-4-kelompok-5.firebasestorage.app',
-    measurementId: 'G-EKZ5ZGDMFD',
+    apiKey: 'AIzaSyArWqh3W9ulCj2Ah2CmkS-QaSCZE1wZg54',
+    appId: '1:259783163777:web:05f71f101e94e867d1f280',
+    messagingSenderId: '259783163777',
+    projectId: 'crud-kelompok-5',
+    authDomain: 'crud-kelompok-5.firebaseapp.com',
+    storageBucket: 'crud-kelompok-5.firebasestorage.app',
+    measurementId: 'G-3E0VJ8XXM6',
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyBLEIjwQ0J9HFR5Ika34y5ZaDZOCX2xEtw',
-    appId: '1:555241514122:android:d50ff3cb0cd2f7f9d83973',
-    messagingSenderId: '555241514122',
-    projectId: 'kuis-4-kelompok-5',
-    storageBucket: 'kuis-4-kelompok-5.firebasestorage.app',
+    apiKey: 'AIzaSyBTLgxkI_zCdcnuRURPllYeIPYA148nAho',
+    appId: '1:259783163777:android:931dff9d7c3e7b43d1f280',
+    messagingSenderId: '259783163777',
+    projectId: 'crud-kelompok-5',
+    storageBucket: 'crud-kelompok-5.firebasestorage.app',
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyBf1vp74y4Uja7Vc2jnarzMEv_qETDE5WU',
-    appId: '1:555241514122:ios:41b41514e230b8c9d83973',
-    messagingSenderId: '555241514122',
-    projectId: 'kuis-4-kelompok-5',
-    storageBucket: 'kuis-4-kelompok-5.firebasestorage.app',
+    apiKey: 'AIzaSyDfIbplRZAU8q77dPmYIEywcuArHaC4wPA',
+    appId: '1:259783163777:ios:7b33bc2de87d1630d1f280',
+    messagingSenderId: '259783163777',
+    projectId: 'crud-kelompok-5',
+    storageBucket: 'crud-kelompok-5.firebasestorage.app',
+    iosClientId: '259783163777-cub78fktsvfct5j8t34g18vgouruednu.apps.googleusercontent.com',
     iosBundleId: 'com.example.quizCrudKel5',
   );
 
   static const FirebaseOptions macos = FirebaseOptions(
-    apiKey: 'AIzaSyBf1vp74y4Uja7Vc2jnarzMEv_qETDE5WU',
-    appId: '1:555241514122:ios:41b41514e230b8c9d83973',
-    messagingSenderId: '555241514122',
-    projectId: 'kuis-4-kelompok-5',
-    storageBucket: 'kuis-4-kelompok-5.firebasestorage.app',
+    apiKey: 'AIzaSyDfIbplRZAU8q77dPmYIEywcuArHaC4wPA',
+    appId: '1:259783163777:ios:7b33bc2de87d1630d1f280',
+    messagingSenderId: '259783163777',
+    projectId: 'crud-kelompok-5',
+    storageBucket: 'crud-kelompok-5.firebasestorage.app',
+    iosClientId: '259783163777-cub78fktsvfct5j8t34g18vgouruednu.apps.googleusercontent.com',
     iosBundleId: 'com.example.quizCrudKel5',
   );
 
   static const FirebaseOptions windows = FirebaseOptions(
-    apiKey: 'AIzaSyAtlCEvSl7pn8L6baDTz2jaP4sb4wC7inA',
-    appId: '1:555241514122:web:5e4f108227e7f920d83973',
-    messagingSenderId: '555241514122',
-    projectId: 'kuis-4-kelompok-5',
-    authDomain: 'kuis-4-kelompok-5.firebaseapp.com',
-    storageBucket: 'kuis-4-kelompok-5.firebasestorage.app',
-    measurementId: 'G-KQV4TLXPYC',
+    apiKey: 'AIzaSyArWqh3W9ulCj2Ah2CmkS-QaSCZE1wZg54',
+    appId: '1:259783163777:web:c3ba5e4cca159696d1f280',
+    messagingSenderId: '259783163777',
+    projectId: 'crud-kelompok-5',
+    authDomain: 'crud-kelompok-5.firebaseapp.com',
+    storageBucket: 'crud-kelompok-5.firebasestorage.app',
+    measurementId: 'G-KDKHNJ7TL2',
   );
+
 }

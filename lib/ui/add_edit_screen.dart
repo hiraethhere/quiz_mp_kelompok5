@@ -213,7 +213,7 @@ class _AddEditScreenState extends State<AddEditScreen> {
                               ),
                               const SizedBox(height: 8),
                               Text(
-                                'Gunakan foto kecil agar aman untuk Web/Windows.',
+                                'Maks. 300Kb',
                                 style: TextStyle(color: Colors.grey.shade600, fontSize: 12),
                               ),
                             ],
